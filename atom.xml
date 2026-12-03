@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Todo sobre mí - Blog de Ángel</title>
+  <subtitle>Conoce más sobre mí, mis momentos, mi galería de fotos y mis intereses.</subtitle>
+  <link href="https://martinezruzangel-star.github.io/mi-webblog-/atom.xml" rel="self" type="application/atom+xml" />
+  <link href="https://martinezruzangel-star.github.io/mi-webblog-/" rel="alternate" type="text/html" />
+  <id>https://martinezruzangel-star.github.io/mi-webblog-/</id>
+  <updated>2026-12-03T18:36:00+01:00</updated>
+  <author>
+    <name>Ángel Martínez</name>
+    <email>maruan_aliesma@iesmedinaazaha.es</email>
+  </author>
+
+  <entry>
+    <title>Bienvenidos a mi blog personal</title>
+    <link href="https://martinezruzangel-star.github.io/mi-webblog-/index.html" />
+    <id>https://martinezruzangel-star.github.io/mi-webblog-/index.html#bienvenida</id>
+    <updated>2026-12-03T16:00:00+01:00</updated>
+    <summary>Hola, me llamo Ángel y esta página web la utilizaré como blog personal. Aquí comparto mis mejores momentos con amigos y mis intereses.</summary>
+  </entry>
+
+  <entry>
+    <title>Nueva galería de fotos favorita</title>
+    <link href="https://martinezruzangel-star.github.io/mi-webblog-/galeria.html" />
+    <id>https://martinezruzangel-star.github.io/mi-webblog-/galeria.html#fotos</id>
+    <updated>2026-12-03T16:15:00+01:00</updated>
+    <summary>He actualizado la galería con mis fotografías favoritas y recuerdos recientes.</summary>
+  </entry>
+
+  <entry>
+    <title>Hablemos - Sección de contacto</title>
+    <link href="https://martinezruzangel-star.github.io/mi-webblog-/contacto.html" />
+    <id>https://martinezruzangel-star.github.io/mi-webblog-/contacto.html#contacto</id>
+    <updated>2026-12-03T16:30:00+01:00</updated>
+    <summary>¿Quieres escribirme? Ya tienes disponibles mi correo electrónico y mi cuenta de Instagram en la sección de contacto.</summary>
+  </entry>
+</feed>

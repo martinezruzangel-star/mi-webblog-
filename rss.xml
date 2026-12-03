@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Todo sobre mí - Blog de Ángel</title>
+    <link>https://martinezruzangel-star.github.io/mi-webblog-/</link>
+    <description>Conoce más sobre mí, mis momentos, mi galería de fotos y mis intereses.</description>
+    <language>es-es</language>
+    <lastBuildDate>Thu, 03 Dec 2026 18:25:00 +0100</lastBuildDate>
+    <atom:link href="https://martinezruzangel-star.github.io/mi-webblog-/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Bienvenidos a mi blog personal</title>
+      <link>https://martinezruzangel-star.github.io/mi-webblog-/index.html</link>
+      <guid>https://martinezruzangel-star.github.io/mi-webblog-/index.html#bienvenida</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 +0100</pubDate>
+      <description>Hola, me llamo Ángel y esta página web la utilizaré como blog personal. Aquí comparto mis mejores momentos con amigos y mis intereses.</description>
+    </item>
+
+    <item>
+      <title>Nueva galería de fotos favorita</title>
+      <link>https://martinezruzangel-star.github.io/mi-webblog-/galeria.html</link>
+      <guid>https://martinezruzangel-star.github.io/mi-webblog-/galeria.html#fotos</guid>
+      <pubDate>Thu, 03 Dec 2026 16:15:00 +0100</pubDate>
+      <description>He actualizado la galería con mis fotografías favoritas y recuerdos recientes.</description>
+    </item>
+
+    <item>
+      <title>Hablemos - Sección de contacto</title>
+      <link>https://martinezruzangel-star.github.io/mi-webblog-/contacto.html</link>
+      <guid>https://martinezruzangel-star.github.io/mi-webblog-/contacto.html#contacto</guid>
+      <pubDate>Thu, 03 Dec 2026 16:30:00 +0100</pubDate>
+      <description>¿Quieres escribirme? Ya tienes disponibles mi correo electrónico y mi cuenta de Instagram en la sección de contacto.</description>
+    </item>
+  </channel>
+</rss>
