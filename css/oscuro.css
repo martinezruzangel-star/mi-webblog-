@@ -1,0 +1,12 @@
+:root {
+  --fondo: #14171a;
+  --tarjeta: #1e2328;
+  --texto: #e8e6e3;
+  --suave: #a0a0a0;
+  --acento: #f08a5d;
+  --menu: #0d0f11;
+}
+
+.tarjeta, .lateral {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
